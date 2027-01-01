@@ -49,6 +49,10 @@ The robots can also recognise people who gave permission for that. The photos ar
 not in the cloud. That calculation is written in Rust and runs as WebAssembly, which took a photo on my laptop from about
 1.8 seconds to 0.3.
 
+## License
+
+The text on this page is under the [MIT license](LICENSE). The screenshots, the name and logo of the university and the Robot Control software itself are not.
+
 ## Who made it
 
 I build this in a team for the Amsterdam University of Applied Sciences. More of my work is on [gohugo.nl](https://gohugo.nl).
